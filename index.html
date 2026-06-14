@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yesuntug Khadbaatar</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --card: #1a1d24;
+    --accent: #5eead4;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+  }
+  [data-theme="light"] {
+    --bg: #f4f5f7;
+    --card: #ffffff;
+    --accent: #0d9488;
+    --text: #1f2430;
+    --muted: #6b7280;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+  }
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    padding: 14px 20px;
+    background: var(--card);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    transition: background 0.3s;
+  }
+  nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  nav a:hover { color: var(--accent); }
+  #theme-toggle {
+    margin-left: 12px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--accent);
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+  }
+  #theme-toggle:hover {
+    background: var(--accent);
+    color: var(--card);
+  }
+  header {
+    text-align: center;
+    padding: 80px 20px 40px;
+  }
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+  }
+  header p {
+    color: var(--accent);
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+  }
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+  }
+  section {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  }
+  section h2 {
+    color: var(--accent);
+    margin-bottom: 16px;
+    font-size: 1.4rem;
+    border-bottom: 1px solid #2a2e38;
+    padding-bottom: 8px;
+  }
+  .skill {
+    margin-bottom: 16px;
+  }
+  .skill-name {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+  }
+  .skill-bar {
+    background: #2a2e38;
+    border-radius: 6px;
+    height: 10px;
+    overflow: hidden;
+  }
+  .skill-bar-fill {
+    height: 100%;
+    width: 0;
+    background: var(--accent);
+    border-radius: 6px;
+    transition: width 1.2s ease-out;
+  }
+  .about p {
+    color: var(--muted);
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .tag {
+    background: #2a2e38;
+    color: var(--accent);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 20px;
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#what-i-do">What I Do</a>
+    <button id="theme-toggle">🌙 Dark</button>
+  </nav>
+
+  <header>
+    <h1>Yesuntug Khadbaatar</h1>
+    <p>VIDEO EDITOR · AI VIDEO CREATOR · GRAPHIC DESIGNER</p>
+  </header>
+
+  <div class="container">
+
+    <section class="about" id="about">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Yesuntug — 28 years old, working as a real video editor and AI video
+        generator/editor. I also do graphic design work using Canva, Photoshop, and
+        Illustrator. Currently, I'm learning to code and expanding my technical skills.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <div class="skill">
+        <div class="skill-name"><span>Video Editing</span><span>90%</span></div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-name"><span>AI Video Generation / Editing</span><span>85%</span></div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="85%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-name"><span>Canva</span><span>100%</span></div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="100%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-name"><span>Photoshop</span><span>25% (Beginner)</span></div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="25%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-name"><span>Illustrator</span><span>25% (Beginner)</span></div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="25%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-name"><span>Coding</span><span>Currently Learning</span></div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="15%"></div></div>
+      </div>
+    </section>
+
+    <section id="what-i-do">
+      <h2>What I Do</h2>
+      <div class="tags">
+        <span class="tag">Video Editing</span>
+        <span class="tag">AI Video Tools</span>
+        <span class="tag">Graphic Design</span>
+        <span class="tag">Canva</span>
+        <span class="tag">Photoshop</span>
+        <span class="tag">Illustrator</span>
+        <span class="tag">Learning to Code</span>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Yesuntug Khadbaatar. All rights reserved.
+  </footer>
+
+  <script>
+    // Theme toggle
+    const toggle = document.getElementById('theme-toggle');
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+      toggle.textContent = '☀️ Light';
+    }
+    toggle.addEventListener('click', () => {
+      const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      if (isLight) {
+        document.documentElement.removeAttribute('data-theme');
+        toggle.textContent = '🌙 Dark';
+        localStorage.setItem('theme', 'dark');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'light');
+        toggle.textContent = '☀️ Light';
+        localStorage.setItem('theme', 'light');
+      }
+    });
+
+    // Animate skill bars on scroll into view
+    const bars = document.querySelectorAll('.skill-bar-fill');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.width = entry.target.dataset.width;
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.4 });
+    bars.forEach(bar => observer.observe(bar));
+  </script>
+</body>
+</html>
